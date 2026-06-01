@@ -1,0 +1,12 @@
+/* Minimal CSS Reset to let App.css handle all styling cleanly */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
